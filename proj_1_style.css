@@ -1,0 +1,250 @@
+/* 
+   Rheeya Patel Portfolio style sheet
+    Filename: proj_1_style.css
+
+    Author: Rheeya Patel
+    date: 10/7/25
+ */
+
+/* reset styles */
+html {
+   font-size: 18px;
+}
+a, article, audio, body, div, dd, dl, dt, figcaption, figure, footer, header, h1, 
+h2, h3, img, li, nav, p, section, table, tbody, td, tfoot, th, thead, tr, ul {
+   border: 0;
+   padding: 0;
+   margin: 0;
+}
+img {
+   max-width: 30%;
+   height: auto;
+   width: auto;
+}
+ul {
+   list-style-type: none;
+}
+table {
+   border-collapse: collapse;
+   border-spacing: 0;
+}
+
+/* global styles */
+p {
+   margin: 0.4em 0;
+   font-size: 1.1em;
+}
+
+/* body and page container */
+body {
+   font-family: Lato, Arial, Helvetica, sans-serif;
+   background: #79a4e9;
+   text-align: left;
+}
+.container {
+   max-width: 864px;
+   margin: 0 auto;
+   position: relative;
+   background-color: #29155c;
+}
+
+/* skip navigation link */
+p.skipnavigation {
+   margin: 0;
+}
+p.skipnavigation a {
+   position: absolute;
+   left: -10000px;
+}
+p.skipnavigation a:focus {
+   color: black;
+   background-color: snow;
+   top: 2%;
+   left: auto;
+   right: 2%;
+   z-index: 2;
+}
+
+/* header section */
+header {
+   background-color: #29155c;
+   text-align: center;
+}
+
+h1 {
+   font-weight: 700;
+   font-size: 3em;
+   background-color: rgb(22, 7, 64);
+   color: white;
+   padding: 1%;
+}
+
+/* site navigation */
+nav.sitenavigation {
+   padding: 6%;
+   background-color: rgb(75, 98, 147);
+   
+}
+nav.sitenavigation li {
+   margin: 0.6em;
+   font-size: 1.1em;
+}
+nav.sitenavigation a:link {
+   color: white;
+   text-decoration: none;
+}
+nav.sitenavigation a:visited {
+   color: #ffffff;
+}
+nav.sitenavigation a:hover, nav.sitenavigation a:focus {
+   color: white;
+   text-shadow: 2px -2px 0 #000000;
+}
+
+/* main content */
+article {
+   padding: 1% 1% 1% 5%;
+   background-color: rgb(255,255,255);
+   overflow: auto;
+}
+article div {
+    float: left;
+    width: 60%;
+    line-height: 1.5em;
+}
+article figure {
+    width: auto;
+    margin: 1em;
+    float: right;
+    text-align: left;
+}
+
+article img {
+  max-width: 150px; 
+  height: auto;
+  display: block;
+  border: 1px solid black;
+}
+
+.resume dt {
+    font-weight: bold;
+}
+
+.resume dd {
+    margin-left: 2em;
+}
+
+table {
+   width: 100%;
+   border-collapse: collapse;
+   table-layout: fixed; /* Ensures width distribution works */
+}
+
+th {
+   width: 30%; /* First column narrower */
+   text-align: left;
+   padding: 8px;
+   background-color: #f4f4f4;
+}
+
+td {
+   width: 70%; /* Second column wider */
+   padding: 8px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+
+
+audio {
+   padding: 0.4em;
+}
+
+
+
+/* sidebar */
+aside {
+   width: 25%;
+   padding: 2.5%;
+   float: right;
+   background-color: #29155c;
+   color: black;
+   display: none;
+}
+
+/* form styles */
+form {
+    padding: 0.4em;
+    max-width: 205px;
+    float: right;
+    height: auto;
+}
+
+
+
+/* fieldset styles */
+fieldset {
+    margin-bottom: 0.8em;
+}
+legend {
+    font-size: 1.25em;
+}
+.contactinfo legend{
+    margin-left: -0.1em;
+    font-weight: bold;
+}
+
+
+/* footer section */
+footer {
+   padding: 1% 1% 1% 5%;
+   background-color: rgb(22, 7, 64);
+   color: white;
+   clear: both;
+   text-align: center;
+}
+
+/* small screen/tablet styles */
+
+@media screen and (min-width: 500px), print {
+    figure {
+        display: block;
+    }
+}
+
+/* standard/large screen styles */
+
+@media screen and (min-width: 864px) {
+    header {
+        background-color: white;
+    }
+    h1 span {
+        display: none;
+    }
+    h1 img {
+        display: block;
+    }
+    article {
+      float: left;
+      width: 64%;
+    }
+   aside {
+      display: block;
+    }
+}
+
+/* print styles */
+@media print {
+   .container, h1, h2, p {
+      color: black;
+      background: white;
+   }
+   nav {
+      display: none;
+   }
+}
+@page {
+   margin: 1in;
+}

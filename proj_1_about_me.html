@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Rheeya Patel - About Me</title>
+      <!--
+            Rheeya Patel - Professional Portfolio about me
+            filename: proj_1_about_me.html
+
+            Author: Rheeya Patel
+            Date: 10/7/2025
+      -->
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width">
+      <link href='http://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+      <link rel="stylesheet" href="proj_1_style.css">
+   </head>
+   <body>
+      <div class="container">
+         <p class="skipnavigation"><a href="#contentstart">Skip navigation</a></p>
+         <header>
+            <h1>Rheeya Patel</h1>
+         </header>
+         <article id="contentstart"></article>
+         <article>
+            <p>I'm an Information Technology student passionate about learning and problem-solving. I’m currently exploring different areas within IT to build a strong foundation in technology and systems.</p>
+            <p><strong>Future Goal:</strong> Work in cybersecurity to help protect data and create secure digital environments.</p>
+            <p>I'm motivated by the challenge of staying ahead in a constantly evolving tech landscape and look forward to applying my skills to projects that make a real impact.</p>
+            <p><strong>Currently Seeking:</strong> Internship opportunities to gain hands-on experience and further develop my technical expertise.</p>
+            <audio controls>
+               <source src="audio/about_me_recording.mp3" type="audio/mpeg">
+            </audio>
+         </article>
+         <aside>
+            <nav class="sitenavigation">
+            <ul>
+                <li><h2><a href="index.html">Home</a></h2></li> 
+                <li><h2><a href="proj_1_about_me.html">About Me</a></h2></li>
+                <li><h2><a href="proj_1_resume.html">Resume</a></h2></li>
+                <li><h2><a href="proj_1_projects.html">Projects</a></h2></li>
+                <li><h2><a href="proj_1_contact_me.html">Contact Me</a></h2></li>
+            </ul>
+         </nav>
+         </aside>
+         <footer itemtype="http://schema.org/Person" itemscope>
+            <span itemprop="email">Rheeya.Patel001@umb.edu</span> &#8226;
+            <span itemprop="address" itemtype="http://schema.org/PostalAddress" itemscope> 
+               <span itemprop="addressLocality">Boston</span>, 
+               <span itemprop="addressRegion">MA</span> 
+            </span> &#8226;
+            <span itemprop="telephone">(123) 456-7890</span>            
+         </footer>
+      </div>
+      <p>Last Updated: <span id="lastModified"></span></p>
+      <script>
+        const lastModified = new Date(document.lastModified);
+        document.getElementById("lastModified").textContent = lastModified.toLocaleString();
+      </script>
+   </body>
+</html>

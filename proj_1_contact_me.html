@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Rheeya Patel - Contact Me</title>
+      <!--
+            Rheeya Patel - Professional Portfolio contact me
+            filename: proj_1_contact_me.html
+
+            Author: Rheeya Patel
+            Date: 10/7/2025
+      -->
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width">
+      <link href='http://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+      <link rel="stylesheet" href="proj_1_style.css">
+   </head>
+   <body>
+      <div class="container">
+         <p class="skipnavigation"><a href="#contentstart">Skip navigation</a></p>
+         <header>
+            <h1>Rheeya Patel</h1>
+         </header>
+         <article id="contentstart"></article>
+         <article>
+            <div>
+                <h2>Phone Number</h2>
+                <p>123-456-7890</p>
+                <h2>Email</h2>
+                <p>Rheeya.Patel001@umb.edu</p>
+                <h2><a href="https://www.linkedin.com/in/rheeya-patel-8a76b5243/" target="_blank">My LinkedIn</a></h2>
+                <audio controls>
+                    <source src="audio/contact_me_recording.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+                <form action="results.html">
+                    <fieldset class="contactinfo">
+                        <legend>Leave Your Contact Information!</legend>
+                        <div>
+                        <label for="nameinput">
+                            Name
+                            <input type="text" name="name" id="nameinput">
+                        </label>
+                        </div>
+                        <div>
+                        <label for="businessinput">
+                            Name of Business
+                            <input type="text" name="business" id="businessinput">
+                        </label>
+                        </div>
+                        <div>
+                        <label for="phoneinput">
+                            Phone
+                            <input type="tel" name="phone" id="phoneinput">
+                        </label>
+                        </div>
+                    <fieldset class="submitbutton">
+                        <input type="submit" id="submit" value="Submit Request">
+                    </fieldset>   
+                    </fieldset>
+                </form>
+         </article>
+         <aside>
+            <nav class="sitenavigation">
+            <ul>
+                <li><h2><a href="index.html">Home</a></h2></li> 
+                <li><h2><a href="proj_1_about_me.html">About Me</a></h2></li>
+                <li><h2><a href="proj_1_resume.html">Resume</a></h2></li>
+                <li><h2><a href="proj_1_projects.html">Projects</a></h2></li>
+                <li><h2><a href="proj_1_contact_me.html">Contact Me</a></h2></li>
+            </ul>
+         </nav>
+         </aside>
+         <footer itemtype="http://schema.org/Person" itemscope>
+            <span itemprop="email">Rheeya.Patel001@umb.edu</span> &#8226;
+            <span itemprop="address" itemtype="http://schema.org/PostalAddress" itemscope> 
+               <span itemprop="addressLocality">Boston</span>, 
+               <span itemprop="addressRegion">MA</span> 
+            </span> &#8226;
+            <span itemprop="telephone">(123) 456-7890</span>            
+         </footer>
+      </div>
+      <p>Last Updated: <span id="lastModified"></span></p>
+      <script>
+        const lastModified = new Date(document.lastModified);
+        document.getElementById("lastModified").textContent = lastModified.toLocaleString();
+      </script>
+   </body>
+</html>
